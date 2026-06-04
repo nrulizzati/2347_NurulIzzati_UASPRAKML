@@ -1,7 +1,10 @@
-fastapi
-uvicorn
-python-multipart
-torchvision
-Pillow
-google-genai
-python-dotenv
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+python-dotenv==1.0.1
+torch==2.3.1
+torchvision==0.18.1
+Pillow==10.4.0
+google-genai==1.0.0
+pydantic==2.8.2
+numpy==1.26.4
